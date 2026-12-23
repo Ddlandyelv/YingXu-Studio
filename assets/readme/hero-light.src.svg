@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="622" viewBox="0 0 1240 622"><title>映序工坊 · 在 Windows 上按字幕剪视频</title><desc>一块剪辑场记板。成片字幕轨按照导出的时间码，依次显示显卡算力翻倍、速度呢、我们来做个对比。</desc>
+<rect x="0" y="0" width="1240" height="622" rx="0" fill="#EAF0FF"/>
+<rect x="48" y="109" width="1144" height="465" rx="24" fill="#FFFFFF"/>
+<g transform="rotate(-2.5 54 83)">
+<rect x="48" y="64" width="1144" height="61" rx="11" fill="#0A2851"/>
+<path fill="#BBD3FA" d="M89 64h51l-32 61h-51Z"/>
+<path fill="#BBD3FA" d="M191 64h51l-32 61h-51Z"/>
+<path fill="#78E2DA" d="M293 64h51l-32 61h-51Z"/>
+<path fill="#BBD3FA" d="M395 64h51l-32 61h-51Z"/>
+<path fill="#BBD3FA" d="M497 64h51l-32 61h-51Z"/>
+<path fill="#BBD3FA" d="M599 64h51l-32 61h-51Z"/>
+<path fill="#BBD3FA" d="M701 64h51l-32 61h-51Z"/>
+<path fill="#BBD3FA" d="M803 64h51l-32 61h-51Z"/>
+<path fill="#BBD3FA" d="M905 64h51l-32 61h-51Z"/>
+<path fill="#78E2DA" d="M1007 64h51l-32 61h-51Z"/>
+<path fill="#BBD3FA" d="M1109 64h51l-32 61h-51Z"/>
+</g>
+<rect x="48" y="122" width="1144" height="21" rx="0" fill="#0A2851"/>
+<path fill="#1649BF" d="M57 122h51l11 21h-51Z"/>
+<path fill="#1649BF" d="M159 122h51l11 21h-51Z"/>
+<path fill="#1649BF" d="M261 122h51l11 21h-51Z"/>
+<path fill="#1649BF" d="M363 122h51l11 21h-51Z"/>
+<path fill="#1649BF" d="M465 122h51l11 21h-51Z"/>
+<path fill="#1649BF" d="M567 122h51l11 21h-51Z"/>
+<path fill="#1649BF" d="M669 122h51l11 21h-51Z"/>
+<path fill="#1649BF" d="M771 122h51l11 21h-51Z"/>
+<path fill="#1649BF" d="M873 122h51l11 21h-51Z"/>
+<path fill="#1649BF" d="M975 122h51l11 21h-51Z"/>
+<path fill="#1649BF" d="M1077 122h51l11 21h-51Z"/>
+<rect x="48" y="64" width="69" height="79" rx="10" fill="#1C3661"/>
+<circle cx="68" cy="84" r="6" fill="#BCD3F3"/>
+<circle cx="68" cy="121" r="6" fill="#BCD3F3"/>
+<circle cx="96" cy="121" r="6" fill="#BCD3F3"/>
+<text x="87" y="297" font-family="Noto" font-size="142" fill="#1649BF" text-anchor="start">映序工坊</text>
+<text x="1144" y="224" font-family="Noto" font-size="42" fill="#10213D" text-anchor="end">Windows</text>
+<text x="1144" y="289" font-family="Noto" font-size="48" fill="#10213D" text-anchor="end">按字幕剪视频</text>
+<path stroke="#D0DDF8" stroke-width="3" d="M94 337L1146 337"/>
+<text x="95" y="381" font-family="Noto" font-size="30" fill="#10213D" text-anchor="start">成片字幕.srt</text>
+<text x="1145" y="382" font-family="Mono" font-size="27" fill="#36527D" text-anchor="end">00:00:04,920</text>
+<path stroke="#6480B0" stroke-width="2" d="M95 402L95 416"/>
+<path stroke="#6480B0" stroke-width="2" d="M116 402L116 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M137 402L137 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M158 402L158 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M179 402L179 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M200 402L200 416"/>
+<path stroke="#6480B0" stroke-width="2" d="M221 402L221 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M242 402L242 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M263 402L263 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M284 402L284 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M305 402L305 416"/>
+<path stroke="#6480B0" stroke-width="2" d="M326 402L326 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M347 402L347 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M368 402L368 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M389 402L389 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M410 402L410 416"/>
+<path stroke="#6480B0" stroke-width="2" d="M431 402L431 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M452 402L452 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M473 402L473 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M494 402L494 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M515 402L515 416"/>
+<path stroke="#6480B0" stroke-width="2" d="M536 402L536 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M557 402L557 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M578 402L578 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M599 402L599 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M620 402L620 416"/>
+<path stroke="#6480B0" stroke-width="2" d="M641 402L641 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M662 402L662 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M683 402L683 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M704 402L704 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M725 402L725 416"/>
+<path stroke="#6480B0" stroke-width="2" d="M746 402L746 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M767 402L767 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M788 402L788 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M809 402L809 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M830 402L830 416"/>
+<path stroke="#6480B0" stroke-width="2" d="M851 402L851 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M872 402L872 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M893 402L893 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M914 402L914 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M935 402L935 416"/>
+<path stroke="#6480B0" stroke-width="2" d="M956 402L956 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M977 402L977 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M998 402L998 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M1019 402L1019 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M1040 402L1040 416"/>
+<path stroke="#6480B0" stroke-width="2" d="M1061 402L1061 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M1082 402L1082 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M1103 402L1103 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M1124 402L1124 408"/>
+<path stroke="#6480B0" stroke-width="2" d="M1145 402L1145 416"/>
+<rect x="95" y="433" width="264" height="65" rx="9" fill="#D0DDF8"/>
+<text x="227" y="476" font-family="Noto" font-size="31" fill="#10213D" text-anchor="middle">显卡算力翻倍</text>
+<rect x="367" y="433" width="179" height="65" rx="9" fill="#78E2DA"/>
+<text x="456" y="476" font-family="Noto" font-size="31" fill="#0A2851" text-anchor="middle">速度呢？</text>
+<rect x="628" y="433" width="517" height="65" rx="9" fill="#D0DDF8"/>
+<text x="886" y="476" font-family="Noto" font-size="31" fill="#10213D" text-anchor="middle">我们来做个对比</text>
+<path stroke="#1649BF" stroke-width="4" d="M98 523L98 529"/>
+<path stroke="#1649BF" stroke-width="4" d="M105 519L105 533"/>
+<path stroke="#1649BF" stroke-width="4" d="M112 514L112 538"/>
+<path stroke="#1649BF" stroke-width="4" d="M119 510L119 542"/>
+<path stroke="#1649BF" stroke-width="4" d="M126 508L126 544"/>
+<path stroke="#1649BF" stroke-width="4" d="M133 509L133 543"/>
+<path stroke="#1649BF" stroke-width="4" d="M140 512L140 540"/>
+<path stroke="#1649BF" stroke-width="4" d="M147 517L147 535"/>
+<path stroke="#1649BF" stroke-width="4" d="M154 521L154 531"/>
+<path stroke="#1649BF" stroke-width="4" d="M161 522L161 530"/>
+<path stroke="#1649BF" stroke-width="4" d="M168 519L168 533"/>
+<path stroke="#1649BF" stroke-width="4" d="M175 517L175 535"/>
+<path stroke="#1649BF" stroke-width="4" d="M182 515L182 537"/>
+<path stroke="#1649BF" stroke-width="4" d="M189 514L189 538"/>
+<path stroke="#1649BF" stroke-width="4" d="M196 511L196 541"/>
+<path stroke="#1649BF" stroke-width="4" d="M203 509L203 543"/>
+<path stroke="#1649BF" stroke-width="4" d="M210 507L210 545"/>
+<path stroke="#1649BF" stroke-width="4" d="M217 508L217 544"/>
+<path stroke="#1649BF" stroke-width="4" d="M224 511L224 541"/>
+<path stroke="#1649BF" stroke-width="4" d="M231 517L231 535"/>
+<path stroke="#1649BF" stroke-width="4" d="M238 523L238 529"/>
+<path stroke="#1649BF" stroke-width="4" d="M245 516L245 536"/>
+<path stroke="#1649BF" stroke-width="4" d="M252 510L252 542"/>
+<path stroke="#1649BF" stroke-width="4" d="M259 507L259 545"/>
+<path stroke="#1649BF" stroke-width="4" d="M266 508L266 544"/>
+<path stroke="#1649BF" stroke-width="4" d="M273 511L273 541"/>
+<path stroke="#1649BF" stroke-width="4" d="M280 515L280 537"/>
+<path stroke="#1649BF" stroke-width="4" d="M287 520L287 532"/>
+<path stroke="#1649BF" stroke-width="4" d="M294 523L294 529"/>
+<path stroke="#1649BF" stroke-width="4" d="M301 521L301 531"/>
+<path stroke="#1649BF" stroke-width="4" d="M308 521L308 531"/>
+<path stroke="#1649BF" stroke-width="4" d="M315 521L315 531"/>
+<path stroke="#1649BF" stroke-width="4" d="M322 522L322 530"/>
+<path stroke="#1649BF" stroke-width="4" d="M329 523L329 529"/>
+<path stroke="#1649BF" stroke-width="4" d="M336 523L336 529"/>
+<path stroke="#1649BF" stroke-width="4" d="M343 523L343 529"/>
+<path stroke="#1649BF" stroke-width="4" d="M350 523L350 529"/>
+<path stroke="#1649BF" stroke-width="4" d="M357 522L357 530"/>
+<path stroke="#1649BF" stroke-width="4" d="M364 523L364 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M371 523L371 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M378 523L378 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M385 522L385 530"/>
+<path stroke="#6480B0" stroke-width="4" d="M392 521L392 531"/>
+<path stroke="#6480B0" stroke-width="4" d="M399 520L399 532"/>
+<path stroke="#6480B0" stroke-width="4" d="M406 520L406 532"/>
+<path stroke="#6480B0" stroke-width="4" d="M413 521L413 531"/>
+<path stroke="#6480B0" stroke-width="4" d="M420 522L420 530"/>
+<path stroke="#6480B0" stroke-width="4" d="M427 523L427 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M434 523L434 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M441 523L441 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M448 522L448 530"/>
+<path stroke="#6480B0" stroke-width="4" d="M455 520L455 532"/>
+<path stroke="#6480B0" stroke-width="4" d="M462 519L462 533"/>
+<path stroke="#6480B0" stroke-width="4" d="M469 518L469 534"/>
+<path stroke="#6480B0" stroke-width="4" d="M476 519L476 533"/>
+<path stroke="#6480B0" stroke-width="4" d="M483 520L483 532"/>
+<path stroke="#6480B0" stroke-width="4" d="M490 522L490 530"/>
+<path stroke="#6480B0" stroke-width="4" d="M497 523L497 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M504 521L504 531"/>
+<path stroke="#6480B0" stroke-width="4" d="M511 520L511 532"/>
+<path stroke="#6480B0" stroke-width="4" d="M518 518L518 534"/>
+<path stroke="#6480B0" stroke-width="4" d="M525 516L525 536"/>
+<path stroke="#6480B0" stroke-width="4" d="M532 512L532 540"/>
+<path stroke="#6480B0" stroke-width="4" d="M539 509L539 543"/>
+<path stroke="#6480B0" stroke-width="4" d="M546 524L546 528"/>
+<path stroke="#6480B0" stroke-width="4" d="M553 524L553 528"/>
+<path stroke="#6480B0" stroke-width="4" d="M560 524L560 528"/>
+<path stroke="#6480B0" stroke-width="4" d="M567 524L567 528"/>
+<path stroke="#6480B0" stroke-width="4" d="M574 524L574 528"/>
+<path stroke="#6480B0" stroke-width="4" d="M581 524L581 528"/>
+<path stroke="#6480B0" stroke-width="4" d="M588 524L588 528"/>
+<path stroke="#6480B0" stroke-width="4" d="M595 524L595 528"/>
+<path stroke="#6480B0" stroke-width="4" d="M602 524L602 528"/>
+<path stroke="#6480B0" stroke-width="4" d="M609 524L609 528"/>
+<path stroke="#6480B0" stroke-width="4" d="M616 524L616 528"/>
+<path stroke="#6480B0" stroke-width="4" d="M623 524L623 528"/>
+<path stroke="#6480B0" stroke-width="4" d="M630 523L630 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M637 518L637 534"/>
+<path stroke="#6480B0" stroke-width="4" d="M644 516L644 536"/>
+<path stroke="#6480B0" stroke-width="4" d="M651 515L651 537"/>
+<path stroke="#6480B0" stroke-width="4" d="M658 516L658 536"/>
+<path stroke="#6480B0" stroke-width="4" d="M665 517L665 535"/>
+<path stroke="#6480B0" stroke-width="4" d="M672 519L672 533"/>
+<path stroke="#6480B0" stroke-width="4" d="M679 520L679 532"/>
+<path stroke="#6480B0" stroke-width="4" d="M686 521L686 531"/>
+<path stroke="#6480B0" stroke-width="4" d="M693 522L693 530"/>
+<path stroke="#6480B0" stroke-width="4" d="M700 523L700 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M707 523L707 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M714 523L714 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M721 523L721 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M728 522L728 530"/>
+<path stroke="#6480B0" stroke-width="4" d="M735 521L735 531"/>
+<path stroke="#6480B0" stroke-width="4" d="M742 520L742 532"/>
+<path stroke="#6480B0" stroke-width="4" d="M749 520L749 532"/>
+<path stroke="#6480B0" stroke-width="4" d="M756 521L756 531"/>
+<path stroke="#6480B0" stroke-width="4" d="M763 522L763 530"/>
+<path stroke="#6480B0" stroke-width="4" d="M770 523L770 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M777 521L777 531"/>
+<path stroke="#6480B0" stroke-width="4" d="M784 521L784 531"/>
+<path stroke="#6480B0" stroke-width="4" d="M791 520L791 532"/>
+<path stroke="#6480B0" stroke-width="4" d="M798 521L798 531"/>
+<path stroke="#6480B0" stroke-width="4" d="M805 522L805 530"/>
+<path stroke="#6480B0" stroke-width="4" d="M812 523L812 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M819 523L819 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M826 523L826 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M833 523L833 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M840 523L840 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M847 523L847 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M854 521L854 531"/>
+<path stroke="#6480B0" stroke-width="4" d="M861 520L861 532"/>
+<path stroke="#6480B0" stroke-width="4" d="M868 517L868 535"/>
+<path stroke="#6480B0" stroke-width="4" d="M875 515L875 537"/>
+<path stroke="#6480B0" stroke-width="4" d="M882 512L882 540"/>
+<path stroke="#6480B0" stroke-width="4" d="M889 512L889 540"/>
+<path stroke="#6480B0" stroke-width="4" d="M896 513L896 539"/>
+<path stroke="#6480B0" stroke-width="4" d="M903 518L903 534"/>
+<path stroke="#6480B0" stroke-width="4" d="M910 522L910 530"/>
+<path stroke="#6480B0" stroke-width="4" d="M917 513L917 539"/>
+<path stroke="#6480B0" stroke-width="4" d="M924 506L924 546"/>
+<path stroke="#6480B0" stroke-width="4" d="M931 501L931 551"/>
+<path stroke="#6480B0" stroke-width="4" d="M938 500L938 552"/>
+<path stroke="#6480B0" stroke-width="4" d="M945 503L945 549"/>
+<path stroke="#6480B0" stroke-width="4" d="M952 509L952 543"/>
+<path stroke="#6480B0" stroke-width="4" d="M959 517L959 535"/>
+<path stroke="#6480B0" stroke-width="4" d="M966 522L966 530"/>
+<path stroke="#6480B0" stroke-width="4" d="M973 517L973 535"/>
+<path stroke="#6480B0" stroke-width="4" d="M980 513L980 539"/>
+<path stroke="#6480B0" stroke-width="4" d="M987 512L987 540"/>
+<path stroke="#6480B0" stroke-width="4" d="M994 512L994 540"/>
+<path stroke="#6480B0" stroke-width="4" d="M1001 513L1001 539"/>
+<path stroke="#6480B0" stroke-width="4" d="M1008 514L1008 538"/>
+<path stroke="#6480B0" stroke-width="4" d="M1015 515L1015 537"/>
+<path stroke="#6480B0" stroke-width="4" d="M1022 515L1022 537"/>
+<path stroke="#6480B0" stroke-width="4" d="M1029 517L1029 535"/>
+<path stroke="#6480B0" stroke-width="4" d="M1036 519L1036 533"/>
+<path stroke="#6480B0" stroke-width="4" d="M1043 522L1043 530"/>
+<path stroke="#6480B0" stroke-width="4" d="M1050 522L1050 530"/>
+<path stroke="#6480B0" stroke-width="4" d="M1057 519L1057 533"/>
+<path stroke="#6480B0" stroke-width="4" d="M1064 518L1064 534"/>
+<path stroke="#6480B0" stroke-width="4" d="M1071 518L1071 534"/>
+<path stroke="#6480B0" stroke-width="4" d="M1078 519L1078 533"/>
+<path stroke="#6480B0" stroke-width="4" d="M1085 521L1085 531"/>
+<path stroke="#6480B0" stroke-width="4" d="M1092 523L1092 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M1099 523L1099 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M1106 523L1106 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M1113 523L1113 529"/>
+<path stroke="#6480B0" stroke-width="4" d="M1120 521L1120 531"/>
+<path stroke="#6480B0" stroke-width="4" d="M1127 521L1127 531"/>
+<path stroke="#6480B0" stroke-width="4" d="M1134 520L1134 532"/>
+<path fill="#D24420" d="M356 399h22v16l-11 11-11-11Z"/>
+<path stroke="#D24420" stroke-width="3" d="M367 410L367 552"/>
+</svg>

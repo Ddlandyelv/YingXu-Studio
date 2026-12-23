@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="映序工坊：开源本地内容生产线与多平台运营中控。找、拆、写、审、多平台自动填表发布、运营大屏与 1/3/7 天同龄复盘。">
+<title>映序工坊 · Windows 创作工作台</title>
+<link rel="icon" href="/img/yingxu.svg" type="image/svg+xml">
+<script>
+try {
+  var t = localStorage.getItem('ps:theme');
+  if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t;
+  else document.documentElement.dataset.theme = 'dark';
+} catch (e) {
+  document.documentElement.dataset.theme = 'dark';
+}
+</script>
+<link rel="stylesheet" href="/css/tokens.css?v=11">
+<link rel="stylesheet" href="/css/layout.css?v=14">
+<link rel="stylesheet" href="/css/views.css?v=26">
+</head>
+<body>
+<div id="app">
+  <div class="yx-loading" role="status">
+    <img src="/img/yingxu.svg" width="48" height="48" alt="">
+    <b>映序工坊</b><span>正在载入本地工程…</span>
+  </div>
+</div>
+<div id="tip" role="tooltip"></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="/js/icons.js?v=10"></script>
+<script src="/js/data.js?v=22"></script>
+<script src="/js/i18n.js?v=7"></script>
+<script src="/js/charts.js?v=17"></script>
+<script src="/js/core.js?v=33"></script>
+<script src="/js/ui-ux.js?v=3"></script>
+<script src="/js/pages-home.js?v=27"></script>
+<script src="/js/pages-flow.js?v=34"></script>
+<script src="/js/pages-ops.js?v=30"></script>
+<script src="/js/pages-more.js?v=29"></script>
+<script>PS.boot();</script>
+</body>
+</html>

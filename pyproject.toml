@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yingxu-studio"
+version = "0.7.0"
+description = "映序工坊 — 开源本地 Agent-First 内容生产线与多平台运营中控（中控、选题、剪辑、发布、运营、复盘）"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "pillow>=10",
+  "python-multipart",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "pyyaml>=6.0",
+  "httpx>=0.27",
+  "websockets>=12.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+yingxu-studio = "yingxu_studio.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+yingxu_studio = ["static/**/*", "native/*.swift"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

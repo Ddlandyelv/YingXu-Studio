@@ -1,0 +1,51 @@
+# 本机构建目录和 Python 缓存
+/build/
+/dist/
+/.venv/
+/.pytest_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.readme-preview/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 个人数据、登录信息和测试现场
+.env
+.env.*
+*.local
+config.yaml*
+*.db
+*.db-*
+*.sqlite*
+desktop-session.json
+desktop-session.tmp
+*.log
+*.key
+*.pem
+*.pfx
+*.p12
+auth.json
+cookies.txt
+chrome-profile/
+Workspace/
+BuildChecks/
+验收 空间-*/
+
+# 大型外部资料与运行时由构建脚本或用户提供
+bundled_catalog/
+Reference/
+Models/
+Runtime/
+WebView/
+Tools/
+*.exe
+*.dll
+*.mp4
+*.mov
+*.wav
+*.zip
+*.7z
+*.bin
